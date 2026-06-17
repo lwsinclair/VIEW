@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_mcareid_nm_clean",
+  "source_file": "1_mcareid_nm.sas",
+  "source_blob_sha": "e32e749de8422c5b3fcff132465395e2275496ce",
+  "source_commit": "913e146a4f3173bf9a613cbb72adea5955ab0eab",
+  "tier": "mock_data",
+  "notes": "Medicare hospital provider name/address standardization DATA step. External CMS CSV (INFILE) replaced with a 10-row inline DATALINES sample of the same column shape; data.* writes redirected to WORK. The where State='TX' subset, rename, and the full tranwrd/substr/compbl name and address standardization logic are unchanged. Output confirms TX subset (9 rows) and correct standardization (e.g. 'county regional rehabilitation' -> 'co regional rehab', 'North Loop ... West' -> 'n lp ... w')."
+}

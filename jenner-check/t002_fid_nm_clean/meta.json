@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_fid_nm_clean",
+  "source_file": "1_fid_nm_clean.sas",
+  "source_blob_sha": "be58f9fb5d7e11c38651af46a74c1746bcc3434f",
+  "source_commit": "913e146a4f3173bf9a613cbb72adea5955ab0eab",
+  "tier": "mock_data",
+  "notes": "Facility-list name/address standardization DATA step (wfid_iter2). External XLSX facility list (PROC IMPORT) replaced with a 7-row inline DATALINES sample of the same column shape (facility/address/city/fid/zip); final data.fid0 write redirected to WORK. The where=(compress(name)~='') subset, the compbl/substr character-scrubbing loops, and the full tranwrd name/address normalization chains are unchanged. Output confirms the blank row is dropped (7->6) and standardization (e.g. 'Memorial Hermann Hospital Inc' -> 'memorial hermann', 'Street' -> 'st')."
+}

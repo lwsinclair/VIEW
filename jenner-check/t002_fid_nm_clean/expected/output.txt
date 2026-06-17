@@ -1,0 +1,75 @@
+                                                                                                                        
+
+  Obs                               facility                    address         city      fid    zip
+    1  Memorial Hermann Hospital Inc          6411 Fannin Street         Houston      4396163  77030
+    2  University of Texas Medical Branch     301 University Boulevard   Galveston    4391440  77555
+    3  Central Texas Medical Center LLC       1301 Wonder World Drive    San Marcos   4400001  78666
+    4  East Texas Med Center Tyler            1000 South Beckham Avenue  Tyler        4400002  75701
+    5  Select Specialty Hospital              3551 Roger Brooke Drive    San Antonio  4400003  78234
+    6  County Regional Rehabilitation Center  4000 North Loop 250 West   Midland      4400004  79707
+    7                                                                                 4400005
+
+                                                                                                                        
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: wfid_iter1
+Observations:  7
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  address   Char     60          
+  2  city      Char     40          
+  3  facility  Char     60          
+  4  fid       Char      7          
+  5  zip       Char     10          
+
+-------------------------------------------------------------------------------
+
+                                                                                                                        
+
+  Obs    zip                               facility                       town        city  c_zip                                                                                                                                                                                                                                                              _src                                                                                                                                                                                                                                                              _des  _len  _i                                                                                                                                                                                                                                                           _tmpvar                  addr                                  fname                       name  _droprow      fid
+    1  77030  Memorial Hermann Hospital Inc          6411 Fannin Street         houston     77030  Memorial Hermann Hospital Inc                                                                                                                                                                                                                                     Memorial Hermann Hospital Inc                                                                                                                                                                                                                                       29  30  Memorial Hermann Hospital Inc                                                                                                                                                                                                                                     6411 fannin st        Memorial Hermann Hospital Inc          memorial hermann                  .  4396163
+    2  77555  University of Texas Medical Branch     301 University Boulevard   galveston   77555  University of Texas Medical Branch                                                                                                                                                                                                                                University of Texas Medical Branch                                                                                                                                                                                                                                  34  35  University of Texas Medical Branch                                                                                                                                                                                                                                301 university blvd   University of Texas Medical Branch     ut br                             .  4391440
+    3  78666  Central Texas Medical Center LLC       1301 Wonder World Drive    sanmarcos   78666  Central Texas Medical Center LLC                                                                                                                                                                                                                                  Central Texas Medical Center LLC                                                                                                                                                                                                                                    32  33  Central Texas Medical Center LLC                                                                                                                                                                                                                                  1301 wonder world dr  Central Texas Medical Center LLC       central texas                     .  4400001
+    4  75701  East Texas Med Center Tyler            1000 South Beckham Avenue  tyler       75701  East Texas Med Center Tyler                                                                                                                                                                                                                                       East Texas Med Center Tyler                                                                                                                                                                                                                                         27  28  East Texas Med Center Tyler                                                                                                                                                                                                                                       1000 s beckham ave    East Texas Med Center Tyler            etmc tyler                        .  4400002
+    5  78234  Select Specialty Hospital              3551 Roger Brooke Drive    sanantonio  78234  Select Specialty Hospital                                                                                                                                                                                                                                         Select Specialty Hospital                                                                                                                                                                                                                                           25  26  Select Specialty Hospital                                                                                                                                                                                                                                         3551 roger brooke dr  Select Specialty Hospital              select specialty hospital         .  4400003
+    6  79707  County Regional Rehabilitation Center  4000 North Loop 250 West   midland     79707  County Regional Rehabilitation Center                                                                                                                                                                                                                             County Regional Rehabilitation Center                                                                                                                                                                                                                               37  38  County Regional Rehabilitation Center                                                                                                                                                                                                                             4000 n lp 250 w       County Regional Rehabilitation Center  co regional rehab                 .  4400004
+
+                                                                                                                        
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: wfid_iter2
+Observations:  6
+Variables:     15
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  addr      Char    200          
+  2  city      Char     40          
+  3  c_zip     Char    200          
+  4  facility  Char     60          
+  5  fid       Char      7  $7.     
+  6  fname     Char    200          
+  7  name      Char    200          
+  8  town      Char    200          
+  9  zip       Char     10  $5.     
+ 10  _des      Char    200  $256.   
+ 11  _droprow   Num      8          
+ 12  _i         Num      8          
+ 13  _len       Num      8          
+ 14  _src      Char    200  $256.   
+ 15  _tmpvar   Char    200  $256.   
+
+-------------------------------------------------------------------------------
+
